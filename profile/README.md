@@ -1,5 +1,7 @@
 # F.E.L.I.X. Rover
 
+![First Prototype Render](../assets/render.jpeg)
+
 Central repository and system documentation for the **F.E.L.I.X.** project, an autonomous 6WD rocker-bogie rover developed as a Master's thesis project.
 
 This page provides an overview of the architecture, links to each subsystem repository, and shared guidelines to keep hardware, firmware, high-level software, and mechanics aligned.
