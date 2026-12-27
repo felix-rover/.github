@@ -24,10 +24,4 @@ The project is split into independent repositories by domain:
 
 The rover is organized into two main layers connected by a dedicated communication bus:
 
-```text
-[ Raspberry Pi (High-Level) ]  <--- UART / USB / CAN --->  [ Teensy 4.1 (Low-Level) ]
-                                                                   |
-                          +----------------------------------------+----------------------------------------+
-                          |                                        |                                        |
-                 [ Power Supply ]                         [ Motor Drivers ]                          [ Sensors & I/O ]
-           (+BATT, +5V, +3V3, VBAT_SENSE)           (6x PWM/DIR + Encoder A/B)                    (I2C, SPI, UART, GPIO)
+![System overview](https://github.com/felix-rover/felix-docs/blob/main/assets/system_overview.png)
