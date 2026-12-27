@@ -24,4 +24,4 @@ The project is split into independent repositories by domain:
 
 The rover is organized into two main layers connected by a dedicated communication bus:
 
-![System overview](https://github.com/felix-rover/felix-docs/blob/main/assets/system_overview.png)
+![System overview](https://raw.githubusercontent.com/felix-rover/felix-docs/main/assets/system_overview.png)
